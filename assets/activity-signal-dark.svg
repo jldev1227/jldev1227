@@ -33,7 +33,7 @@
 
   <text x="240" y="168" fill="#ffffff" stroke="#080b16" stroke-width="2" paint-order="stroke" font-family="Arial Black,Arial Bold,Impact,Haettenschweiler,sans-serif" font-size="56" letter-spacing="-1">JLDEV1227</text>
   <text x="240" y="199" fill="#ffb000" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1">@jldev1227  ·  1227JL.DEV</text>
-  <text x="240" y="226" fill="#8ba9e8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">EN ÓRBITA DESDE AGO 2024  ·  IN ORBIT SINCE AGO 2024  ·  2+ AÑOS</text>
+  <text x="240" y="226" fill="#8ba9e8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">EN ÓRBITA DESDE AGO 2024  ·  IN ORBIT SINCE AGO 2024  ·  3+ AÑOS</text>
 
   <!-- The lifetime commit count, set like a cover number on the wedge. -->
   <text x="1214" y="106" text-anchor="end" fill="#ffffff" stroke="#080b16" stroke-width="2" paint-order="stroke" font-family="Arial Black,Arial Bold,Impact,Haettenschweiler,sans-serif" font-size="78" letter-spacing="-2">2 419</text>
